@@ -1,4 +1,1 @@
-- 👋 Hi, I’m Hugo Ouwerkerk
-- 👀 I’m interested in web defelopment
-- 🌱 I’m currently working on a website that shows your garmin data.
-- 📫 How to reach me hah.ouwerkerk@outlook.com
+I'm Hugo — a backend developer who occasionally lets AI handle the pixels. I'm in the early stages of building Puntcode to get local businesses online. In my free time, I like to cook, lift weights, and travel to places most people don't go.
