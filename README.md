@@ -1,9 +1,10 @@
 # Hi, I'm Hugo.
 
-> Full-stack developer.
+> Full-stack and backend developer.
 
-I'm a full-stack developer based in Uelsen, Germany, who occasionally lets AI handle the pixels.
-I run Puntcode, my own software business, and I'm building KraftLab, a training app for hybrid athletes.
+I study software development, but I like building my own apps more. My hobbies are cooking and working out. Based in Uelsen, Germany.
+
+My portfolio: [self.hah-ouw.dev](https://self.hah-ouw.dev)
 
 ## Tech stack
 
@@ -29,8 +30,10 @@ I run Puntcode, my own software business, and I'm building KraftLab, a training 
 
 ## Projects
 
-- **KraftLab**: a training app for hybrid athletes ([kraftlab.app](https://kraftlab.app))
-- **Landgasthof Koninghoek**: website for the restaurant I work at ([koninghoek.de](https://www.koninghoek.de))
+- **KraftLab**: training app for people who lift and run ([kraftlab.app](https://kraftlab.app))
+- **Landgasthof Koninghoek**: website of the restaurant I work at ([koninghoek.de](https://www.koninghoek.de))
+- **Fort Fumble**: game where you build and run a military supply base, still being built
+- **Bit More Garlic**: recipe box that imports from websites and cookbook photos, not open for sign-ups yet ([bitmoregarlic.hah-ouw.dev](https://bitmoregarlic.hah-ouw.dev))
 - **Puntcode**: my one-person software business ([puntcode.de](https://puntcode.de))
 
 ## Contact
