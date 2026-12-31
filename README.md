@@ -1,48 +1,11 @@
-# Hi, I'm Hugo.
-
-> Full-stack and backend developer.
-
-I study software development, but I like building my own apps more. My hobbies are cooking and working out. Based in Uelsen, Germany.
-
-My portfolio: [self.hah-ouw.dev](https://self.hah-ouw.dev)
-
-## Tech stack
-
-**Backend**
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Symfony](https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**Frontend**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Astro](https://img.shields.io/badge/Astro-FF5D01?style=for-the-badge&logo=astro&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-**Tools**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-**AI**
-
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
-
-## Projects
-
-- **KraftLab**: training app for people who lift and run ([kraftlab.app](https://kraftlab.app))
-- **Landgasthof Koninghoek**: website of the restaurant I work at ([koninghoek.de](https://www.koninghoek.de))
-- **Fort Fumble**: game where you build and run a military supply base, still being built
-- **Bit More Garlic**: recipe box that imports from websites and cookbook photos, not open for sign-ups yet ([bitmoregarlic.hah-ouw.dev](https://bitmoregarlic.hah-ouw.dev))
-- **Puntcode**: my one-person software business ([puntcode.de](https://puntcode.de))
-
-## Contact
-
-- Email: [hah.ouwerkerk@outlook.com](mailto:hah.ouwerkerk@outlook.com)
-- LinkedIn: [Hugo Ouwerkerk](https://www.linkedin.com/in/hugo-ouwerkerk-461125295/)
+<!-- The pictures come from profile/build.py. Same look and text as self.hah-ouw.dev. -->
+<p><a href="https://self.hah-ouw.dev"><picture><source media="(max-width: 767px)" srcset="profile/hero-phone.png"><img src="profile/hero.png" width="100%" align="top" alt="Hugo Ouwerkerk. Full-stack and backend developer. I study software development, but I like building my own apps more. My hobbies are cooking and working out. Based in Uelsen, Germany."></picture></a>
+<a href="https://kraftlab.app"><picture><source media="(max-width: 767px)" srcset="profile/kraftlab-phone.jpg"><img src="profile/kraftlab.jpg" width="100%" align="top" alt="KraftLab. A training app for hybrid athletes. Log gym and cardio, plan your week, sync runs from Strava and connect your own AI coach. In English, German and Dutch. Built with React, Vite, Express, SQLite, Capacitor, Docker."></picture></a>
+<a href="https://www.koninghoek.de"><picture><source media="(max-width: 767px)" srcset="profile/koninghoek-phone.jpg"><img src="profile/koninghoek.jpg" width="100%" align="top" alt="Landgasthof Koninghoek. The website for the restaurant I work at. Digital menu, events and job openings, in German, English and Dutch. I tried to get the SEO as right as I could: structured data, hreflang tags and a sitemap. Built with Astro, React, Tailwind, Docker."></picture></a>
+<a href="https://self.hah-ouw.dev/#fort-fumble"><picture><source media="(max-width: 767px)" srcset="profile/fort-fumble-phone.jpg"><img src="profile/fort-fumble.jpg" width="100%" align="top" alt="Fort Fumble. A game where you build and run a military supply base. Trucks bring goods in, the base stores and makes things, and soldiers rest between missions. Still being built, so there&#x27;s nothing to download yet. Built with Godot, GDScript."></picture></a>
+<a href="https://bitmoregarlic.hah-ouw.dev"><picture><source media="(max-width: 767px)" srcset="profile/bit-more-garlic-phone.jpg"><img src="profile/bit-more-garlic.jpg" width="100%" align="top" alt="Bit More Garlic. A recipe box that imports recipes from websites, Instagram, TikTok and photos of cookbook pages. AI makes a draft, you check it before it&#x27;s saved. Shopping list, cook mode and share links. Not open for sign-ups yet. Built with React, Express, SQLite, Zod, Claude API, Docker."></picture></a>
+<a href="https://self.hah-ouw.dev"><picture><source media="(max-width: 767px)" srcset="profile/stack-phone.png"><img src="profile/stack.png" width="100%" align="top" alt="Tech stack. Backend: PHP, Laravel, Symfony, Python. Frontend: TypeScript, React, Astro, Tailwind. Tools: Docker, SQL, Git. AI: Claude Code, Claude API, MCP."></picture></a>
+<a href="https://self.hah-ouw.dev"><picture><source media="(max-width: 767px)" srcset="profile/portfolio-phone.png"><img src="profile/portfolio.png" width="100%" align="top" alt="Portfolio: self.hah-ouw.dev"></picture></a>
+<a href="https://self.hah-ouw.dev/#contact"><picture><source media="(max-width: 767px)" srcset="profile/email-phone.png"><img src="profile/email.png" width="100%" align="top" alt="Email me: on my website"></picture></a>
+<a href="https://self.hah-ouw.dev/Hugo-Ouwerkerk-CV.pdf"><picture><source media="(max-width: 767px)" srcset="profile/cv-phone.png"><img src="profile/cv.png" width="100%" align="top" alt="Download CV: PDF"></picture></a>
+<a href="https://www.linkedin.com/in/hugo-ouwerkerk-461125295/"><picture><source media="(max-width: 767px)" srcset="profile/linkedin-phone.png"><img src="profile/linkedin.png" width="100%" align="top" alt="LinkedIn: Hugo Ouwerkerk"></picture></a></p>
